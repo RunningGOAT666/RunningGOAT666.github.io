@@ -11,7 +11,7 @@ redirect_from:
 
 # Trustworthy intelligence for connected finance.
 
-I am a Pre-Tenure Associate Professor at the Institute of Financial Technology, Fudan University. My research develops learning systems that can collaborate across institutions, reason over relational data, and operate safely in high-stakes financial environments.
+I am an Associate Professor at the Institute of Financial Technology, Fudan University. My research develops learning systems that can collaborate across institutions, reason over relational data, and operate safely in high-stakes financial environments.
 
 <div class="hero-actions">
   <a class="btn btn--primary" href="/research/">Explore research</a>
@@ -44,7 +44,7 @@ My current work sits at the intersection of federated graph learning and financi
 ## Academic path
 
 <div class="timeline">
-  <div class="timeline-item"><span>2022 — present</span><strong>Fudan University</strong><p>Pre-Tenure Associate Professor, Institute of Financial Technology</p></div>
+  <div class="timeline-item"><span>2022 — present</span><strong>Fudan University</strong><p>Associate Professor, Institute of Financial Technology</p></div>
   <div class="timeline-item"><span>2020 — 2022</span><strong>ShanghaiTech University</strong><p>Postdoctoral Researcher, School of Information Science and Technology</p></div>
   <div class="timeline-item"><span>2019</span><strong>ShanghaiTech University & SIMIT, CAS</strong><p>Joint Ph.D. in Electronic Engineering</p></div>
   <div class="timeline-item"><span>2014</span><strong>Ocean University of China</strong><p>B.S. in Electronic Engineering</p></div>
