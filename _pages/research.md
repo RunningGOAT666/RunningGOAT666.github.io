@@ -1,0 +1,24 @@
+---
+layout: archive
+title: "Research"
+permalink: /research/
+author_profile: true
+---
+
+My research asks a practical question: **how can institutions learn together without giving up control of sensitive data?**
+
+## Federated learning
+
+I study client selection, asynchronous optimization, non-IID data, fairness, and communication-aware learning. The goal is federated systems that remain effective under the constraints of real networks and organizations.
+
+## Graph learning
+
+Financial activity is relational: accounts, devices, merchants, transactions, and institutions form connected systems. My work explores graph representation learning, graph contrastive learning, and personalized federated graph transformers.
+
+## AI for financial security
+
+I develop AI methods for trustworthy financial applications, including privacy-preserving collaboration, risk intelligence, and retrieval-augmented language models where factual reliability matters.
+
+## Edge intelligence
+
+My earlier and continuing work studies computation offloading and over-the-air learning, connecting model design to the communication and computing infrastructure on which distributed intelligence runs.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Hongbin Zhu monogram</title>
+  <desc id="desc">Abstract HZ monogram with connected nodes.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102a43"/><stop offset="1" stop-color="#185adb"/></linearGradient></defs>
+  <rect width="512" height="512" rx="96" fill="#eef6fb"/>
+  <circle cx="404" cy="106" r="18" fill="#00a6a6"/><circle cx="92" cy="396" r="13" fill="#00a6a6"/>
+  <path d="M92 396 166 321M404 106l-65 70M166 321l173-145" stroke="#8fd3d3" stroke-width="7"/>
+  <path d="M126 138v236m0-120h118V138m40 0h114L278 374h120" fill="none" stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round" stroke-width="34"/>
+</svg>

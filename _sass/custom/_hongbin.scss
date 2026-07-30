@@ -1,0 +1,32 @@
+:root {
+  --hb-ink: #102a43;
+  --hb-blue: #185adb;
+  --hb-cyan: #00a6a6;
+  --hb-mist: #eef6fb;
+  --hb-line: rgba(16, 42, 67, 0.12);
+}
+body { letter-spacing: -0.01em; }
+.masthead { border-bottom: 1px solid var(--hb-line); backdrop-filter: blur(12px); }
+.masthead__menu-item--lg a { color: var(--hb-ink); font-weight: 800; }
+.page__title { color: var(--hb-ink); font-size: clamp(2.4rem, 6vw, 5rem); line-height: .96; max-width: 13ch; }
+.page__content { font-size: 1.02rem; }
+.page__content > p:first-of-type { color: #486581; font-size: 1.22rem; line-height: 1.75; max-width: 760px; }
+.hero-kicker { color: var(--hb-blue); font-size: .75rem; font-weight: 800; letter-spacing: .14em; margin: 1rem 0 1.2rem; text-transform: uppercase; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 3rem; }
+.btn { border-radius: 999px; padding: .8rem 1.2rem; }
+.btn--primary { background: var(--hb-blue); }
+.btn--inverse { background: transparent; border: 1px solid var(--hb-line); color: var(--hb-ink) !important; }
+.research-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 2.5rem 0 3.5rem; }
+.research-card { background: linear-gradient(145deg, #fff, var(--hb-mist)); border: 1px solid var(--hb-line); border-radius: 18px; min-height: 190px; padding: 1.35rem; transition: transform .2s ease, box-shadow .2s ease; }
+.research-card:hover { box-shadow: 0 16px 40px rgba(24,90,219,.10); transform: translateY(-4px); }
+.research-card h3 { color: var(--hb-ink); margin: 1rem 0 .5rem; }
+.research-card p { color: #486581; margin: 0; }
+.card-index { color: var(--hb-cyan); font-size: .72rem; font-weight: 800; letter-spacing: .12em; }
+.signal-strip { border-bottom: 1px solid var(--hb-line); border-top: 1px solid var(--hb-line); display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 2.5rem 0; padding: 1rem 0; }
+.signal-strip span { color: var(--hb-ink); font-size: .8rem; font-weight: 750; }
+.author__avatar img { background: var(--hb-mist); border: 0; box-shadow: none; }
+.archive__item-title a { color: var(--hb-ink); }
+@media (max-width: 640px) {
+  .research-grid { grid-template-columns: 1fr; }
+  .research-card { min-height: 0; }
+}
