@@ -41,11 +41,21 @@ My current work sits at the intersection of federated graph learning and financi
 
 <p class="metric-note">Google Scholar snapshot, July 2026. Research profile keywords: FinTech, AI, and Signal Processing. <a href="https://scholar.google.com/citations?user=2apf6gQAAAAJ">View live profile →</a></p>
 
+## Academic path
+
+<div class="timeline">
+  <div class="timeline-item"><span>2022 — present</span><strong>Fudan University</strong><p>Pre-Tenure Associate Professor, Institute of Financial Technology</p></div>
+  <div class="timeline-item"><span>2020 — 2022</span><strong>ShanghaiTech University</strong><p>Postdoctoral Researcher, School of Information Science and Technology</p></div>
+  <div class="timeline-item"><span>2019</span><strong>ShanghaiTech University & SIMIT, CAS</strong><p>Joint Ph.D. in Electronic Engineering</p></div>
+  <div class="timeline-item"><span>2014</span><strong>Ocean University of China</strong><p>B.S. in Electronic Engineering</p></div>
+</div>
+
 ## Selected work
 
 - **Federated Learning with Class Imbalance Reduction**, *EUSIPCO*, 2021.
 - **Online Client Selection for Asynchronous Federated Learning with Fairness Consideration**, *IEEE Transactions on Wireless Communications*, 2022.
 - **DPTVAE: Data-driven Prior-based Tabular Variational Autoencoder for Credit Data Synthesizing**, *Expert Systems with Applications*, 2024.
 - **PerFedGT: A Personalized Federated Graph Transformer for Scale-heterogeneous Graph Data**, *Information Processing & Management*, 2025.
+- **MasterKey: A Multi-Target Backdoor Attack in Federated Learning**, preprint, 2025.
 
 [View the publication list →](/publications/)

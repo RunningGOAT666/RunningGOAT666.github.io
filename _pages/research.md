@@ -9,7 +9,7 @@ My research asks a practical question: **how can institutions learn together wit
 
 ## Federated learning
 
-I study client selection, asynchronous optimization, non-IID data, fairness, and communication-aware learning. The goal is federated systems that remain effective under the constraints of real networks and organizations.
+I study client selection, asynchronous optimization, non-IID data, fairness, communication-aware learning, and adversarial robustness. The goal is federated systems that remain effective—and secure—under the constraints of real networks and organizations.
 
 ## Graph learning
 
@@ -18,6 +18,10 @@ Financial activity is relational: accounts, devices, merchants, transactions, an
 ## AI for financial security
 
 I develop AI methods for trustworthy financial applications, including credit-data synthesis, default prediction, privacy-preserving collaboration, risk intelligence, and retrieval-augmented language models where factual reliability matters.
+
+## Learning security
+
+My recent work investigates multi-target backdoor attacks and the robustness of mainstream defenses in federated learning, connecting privacy-preserving collaboration with the broader security requirements of deployed AI.
 
 ## Edge intelligence
 
