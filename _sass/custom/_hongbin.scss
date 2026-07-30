@@ -24,9 +24,15 @@ body { letter-spacing: -0.01em; }
 .card-index { color: var(--hb-cyan); font-size: .72rem; font-weight: 800; letter-spacing: .12em; }
 .signal-strip { border-bottom: 1px solid var(--hb-line); border-top: 1px solid var(--hb-line); display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 2.5rem 0; padding: 1rem 0; }
 .signal-strip span { color: var(--hb-ink); font-size: .8rem; font-weight: 750; }
+.scholar-grid { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); margin: 1.5rem 0 1rem; }
+.scholar-stat { border-left: 3px solid var(--hb-cyan); padding: .6rem 1rem; }
+.scholar-stat strong { color: var(--hb-ink); display: block; font-size: 2rem; line-height: 1; }
+.scholar-stat span { color: #627d98; font-size: .78rem; }
+.metric-note { color: #829ab1; font-size: .78rem !important; }
 .author__avatar img { background: var(--hb-mist); border: 0; box-shadow: none; }
 .archive__item-title a { color: var(--hb-ink); }
 @media (max-width: 640px) {
   .research-grid { grid-template-columns: 1fr; }
   .research-card { min-height: 0; }
+  .scholar-grid { grid-template-columns: 1fr; }
 }

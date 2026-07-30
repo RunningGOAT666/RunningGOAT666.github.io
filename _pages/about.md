@@ -31,10 +31,21 @@ My current work sits at the intersection of federated graph learning and financi
 
 <div class="signal-strip"><span>Privacy-preserving</span><span>Graph-native</span><span>Financially grounded</span><span>Deployable</span></div>
 
+## Research at a glance
+
+<div class="scholar-grid">
+  <div class="scholar-stat"><strong>1,097</strong><span>Google Scholar citations</span></div>
+  <div class="scholar-stat"><strong>18</strong><span>h-index</span></div>
+  <div class="scholar-stat"><strong>29</strong><span>i10-index</span></div>
+</div>
+
+<p class="metric-note">Google Scholar snapshot, July 2026. Research profile keywords: FinTech, AI, and Signal Processing. <a href="https://scholar.google.com/citations?user=2apf6gQAAAAJ">View live profile →</a></p>
+
 ## Selected work
 
-- **PerFedGT** — personalized federated graph transformers for scale-heterogeneous graph data, *Information Processing & Management*, 2025.
-- **Personalized Graph Transformer for Federated Graph Learning**, *ICASSP*, 2025.
-- **Client Selection With Staleness Compensation in Asynchronous Federated Learning**, *IEEE Transactions on Vehicular Technology*, 2023.
+- **Federated Learning with Class Imbalance Reduction**, *EUSIPCO*, 2021.
+- **Online Client Selection for Asynchronous Federated Learning with Fairness Consideration**, *IEEE Transactions on Wireless Communications*, 2022.
+- **DPTVAE: Data-driven Prior-based Tabular Variational Autoencoder for Credit Data Synthesizing**, *Expert Systems with Applications*, 2024.
+- **PerFedGT: A Personalized Federated Graph Transformer for Scale-heterogeneous Graph Data**, *Information Processing & Management*, 2025.
 
 [View the publication list →](/publications/)

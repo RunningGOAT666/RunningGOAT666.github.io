@@ -17,8 +17,12 @@ Financial activity is relational: accounts, devices, merchants, transactions, an
 
 ## AI for financial security
 
-I develop AI methods for trustworthy financial applications, including privacy-preserving collaboration, risk intelligence, and retrieval-augmented language models where factual reliability matters.
+I develop AI methods for trustworthy financial applications, including credit-data synthesis, default prediction, privacy-preserving collaboration, risk intelligence, and retrieval-augmented language models where factual reliability matters.
 
 ## Edge intelligence
 
 My earlier and continuing work studies computation offloading and over-the-air learning, connecting model design to the communication and computing infrastructure on which distributed intelligence runs.
+
+## Signal processing
+
+Signal processing provides a foundation for my work on distributed sensing, hybrid beamforming, data censoring, over-the-air computation, and communication-efficient federated learning.
