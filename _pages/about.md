@@ -31,16 +31,15 @@ My current work sits at the intersection of federated graph learning and financi
 
 <div class="signal-strip"><span>Privacy-preserving</span><span>Graph-native</span><span>Financially grounded</span><span>Deployable</span></div>
 
-## Research at a glance
+## Publication profile
 
 <div class="scholar-grid">
-  <div class="scholar-stat"><strong>50+</strong><span>publications</span></div>
-  <div class="scholar-stat"><strong>1,097</strong><span>Google Scholar citations</span></div>
-  <div class="scholar-stat"><strong>18</strong><span>h-index</span></div>
-  <div class="scholar-stat"><strong>29</strong><span>i10-index</span></div>
+  <div class="scholar-stat"><strong>50+</strong><span>peer-reviewed publications</span></div>
+  <div class="scholar-stat"><strong>2017-26</strong><span>publication record</span></div>
+  <div class="scholar-stat"><strong>6</strong><span>connected research themes</span></div>
 </div>
 
-<p class="metric-note">Google Scholar snapshot, July 2026. Research profile keywords: FinTech, AI, and Signal Processing. <a href="https://scholar.google.com/citations?user=2apf6gQAAAAJ">View live profile →</a></p>
+<p class="metric-note">Research spanning trustworthy AI, federated learning, graph learning, financial intelligence, edge computing, and signal processing. <a href="/publications/">Explore the publication record →</a></p>
 
 ## Selected work
 
