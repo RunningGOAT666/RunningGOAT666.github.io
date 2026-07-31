@@ -34,21 +34,13 @@ My current work sits at the intersection of federated graph learning and financi
 ## Research at a glance
 
 <div class="scholar-grid">
+  <div class="scholar-stat"><strong>50+</strong><span>publications</span></div>
   <div class="scholar-stat"><strong>1,097</strong><span>Google Scholar citations</span></div>
   <div class="scholar-stat"><strong>18</strong><span>h-index</span></div>
   <div class="scholar-stat"><strong>29</strong><span>i10-index</span></div>
 </div>
 
 <p class="metric-note">Google Scholar snapshot, July 2026. Research profile keywords: FinTech, AI, and Signal Processing. <a href="https://scholar.google.com/citations?user=2apf6gQAAAAJ">View live profile →</a></p>
-
-## Academic path
-
-<div class="timeline">
-  <div class="timeline-item"><span>2022 — present</span><strong>Fudan University</strong><p>Associate Professor, Institute of Financial Technology</p></div>
-  <div class="timeline-item"><span>2020 — 2022</span><strong>ShanghaiTech University</strong><p>Postdoctoral Researcher, School of Information Science and Technology</p></div>
-  <div class="timeline-item"><span>2019</span><strong>ShanghaiTech University & SIMIT, CAS</strong><p>Joint Ph.D. in Electronic Engineering</p></div>
-  <div class="timeline-item"><span>2014</span><strong>Ocean University of China</strong><p>B.S. in Electronic Engineering</p></div>
-</div>
 
 ## Selected work
 
