@@ -15,7 +15,8 @@ I am an Associate Professor at the Institute of Financial Technology, Fudan Univ
 
 <div class="hero-actions">
   <a class="btn btn--primary" href="/research/">Explore research</a>
-  <a class="btn btn--inverse" href="/publications/">Selected publications</a>
+  <a class="btn btn--inverse" href="/publications/">All publications</a>
+  <a class="btn btn--inverse" href="https://scholar.google.com/citations?user=2apf6gQAAAAJ">Google Scholar ↗</a>
 </div>
 
 <div class="research-grid">
