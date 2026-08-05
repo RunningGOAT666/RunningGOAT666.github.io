@@ -10,4 +10,8 @@ Institute of Financial Technology
 Fudan University  
 Shanghai 200433, China
 
-For current institutional information, please visit the [Institute of Financial Technology](https://fintech.fudan.edu.cn/). An email address can be added here once the preferred public contact is confirmed.
+**Email**<br>
+Institutional: [zhuhb@fudan.edu.cn](mailto:zhuhb@fudan.edu.cn)<br>
+Alternative: [rgzhuhb@gmail.com](mailto:rgzhuhb@gmail.com)
+
+For current institutional information, please visit the [Institute of Financial Technology](https://fintech.fudan.edu.cn/).
