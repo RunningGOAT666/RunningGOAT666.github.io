@@ -7,10 +7,10 @@ redirect_from:
   - /about.html
 selected:
   - 2027-explanation-failure
-  - 2023-tab-attention
-  - 2024-dptvae
-  - 2026-masterkey
+  - 2024-hierarchical-fl-convergence
   - 2025-perfedgt
+  - 2023-tab-attention
+  - 2026-masterkey
 ---
 
 I am an Associate Professor at the Institute of Financial Technology, Fudan University. I study **trustworthy AI for finance**, with a focus on credit risk and the security of federated learning.
