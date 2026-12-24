@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Hongbin Zhu · Fudan University"
 title_separator          : "-"
 name                     : &name "Hongbin Zhu"
-description              : &description "Hongbin Zhu is a researcher at Fudan University working on AI, federated learning, graph learning, and financial security."
+description              : &description "Hongbin Zhu, Associate Professor at Fudan University. Trustworthy AI for finance, credit risk, federated learning, and graph learning."
 url                      : "https://runninggoat666.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"

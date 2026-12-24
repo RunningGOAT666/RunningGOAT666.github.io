@@ -1,0 +1,5 @@
+<article class="paper-entry">
+  <a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a>
+  <div>{{ paper.citation | escape | replace: 'H. Zhu', '<strong>H. Zhu</strong>' | replace: 'Hongbin Zhu', '<strong>Hongbin Zhu</strong>' }}</div>
+  <div>{% if paper.accepted %}Accepted at {% endif %}<em>{{ paper.venue | escape }}</em>{% if paper.paperurl and paper.paperurl != 'https://scholar.google.com/citations?user=2apf6gQAAAAJ' %} · <a href="{{ paper.paperurl | escape }}">Record</a>{% endif %}</div>
+</article>

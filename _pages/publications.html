@@ -5,27 +5,14 @@ permalink: /publications/
 author_profile: true
 ---
 
-<p class="pub-note">I have authored or co-authored more than 50 publications spanning federated learning, graph learning, financial AI, signal processing, wireless intelligence, and edge computing. This list has been consolidated from my Google Scholar record and removes duplicate entries. Visit <a href="https://scholar.google.com/citations?user=2apf6gQAAAAJ">Google Scholar</a> for the live profile.</p>
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<p><a href="https://scholar.google.com/citations?user=2apf6gQAAAAJ">Google Scholar</a></p>
+{% assign papers = site.publications | sort: 'date' | reverse %}
+{% for paper in papers %}
+  {% assign year = paper.date | date: '%Y' %}
+  {% assign year = paper.conference_year | default: year | append: '' %}
+  {% if year != previous_year %}
+    <h2>{{ year }}</h2>
+    {% assign previous_year = year %}
+  {% endif %}
+  {% include paper-entry.html %}
+{% endfor %}
