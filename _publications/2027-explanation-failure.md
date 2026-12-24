@@ -7,7 +7,7 @@ date: 2026-12-17
 conference_year: 2027
 accepted: true
 venue: "ICLR 2027"
-citation: "Yandan Tan, Chong Ma, Zhenglai Li, Hongbin Zhu, Yisheng Zou, and Hongfeng Chai. 2027."
+citation: "Y. Tan, C. Ma, Z. Li, H. Zhu, Y. Zou, and H. Chai. 2027."
 excerpt: "Why can a feature score predict the wrong direction of change when a feature is replaced?"
 ---
 
